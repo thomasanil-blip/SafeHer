@@ -27,6 +27,4 @@ Kotlin, Android Studio, XML layouts. No backend or third-party services.
 - Real-time location tracking
 - Verified responder network with proximity notifications
 
-## Author
 
-Thomas Anil
