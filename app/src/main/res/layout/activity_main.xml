@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="SafeHer (Demo)" android:textSize="28sp" android:textStyle="bold" />
+
+    <Button android:id="@+id/btnSos" android:layout_width="200dp"
+        android:layout_height="200dp" android:layout_marginVertical="32dp"
+        android:backgroundTint="#D32F2F" android:text="SOS"
+        android:textColor="#FFFFFF" android:textSize="32sp" />
+
+    <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginBottom="24dp"
+        android:text="DEMO: no active alert" />
+
+    <Button android:id="@+id/btnCall" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Call 112" />
+
+    <Button android:id="@+id/btnCalc" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Calculator" />
+</LinearLayout>
